@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Unavailable </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* CSS Variables - Matching Main CV Theme */
+        :root {
+            --bg-primary: #121212; 
+            --bg-secondary: #1e1e1e; 
+            --text-main: #e0e0e0; 
+            --text-accent: #81b214; /* Neon Green */
+            --text-sub: #bdbdbd;
+            --shadow-color: rgba(0, 0, 0, 0.7);
+            --border-color: #333333;
+        }
+
+        /* Base Body Styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            /* Center content perfectly in the viewport */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .status-container {
+            max-width: 700px;
+            background-color: var(--bg-secondary);
+            box-shadow: 0 10px 40px var(--shadow-color);
+            border-radius: 20px;
+            padding: 50px;
+            text-align: center;
+            border: 2px solid var(--text-accent); /* Highlight border */
+        }
+
+        .icon-large {
+            font-size: 4rem;
+            color: var(--text-accent);
+            margin-bottom: 20px;
+        }
+
+        .status-message h1 {
+            color: var(--text-main);
+            font-weight: 900;
+            margin-bottom: 15px;
+        }
+
+        .status-message p {
+            color: var(--text-sub);
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 30px;
+            background-color: var(--text-accent);
+            color: var(--bg-primary);
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(129, 178, 20, 0.5);
+            transition: transform 0.3s, opacity 0.3s;
+        }
+
+        .back-button:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+            color: var(--bg-primary);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="status-container" data-aos="zoom-in" data-aos-duration="800">
+        
+        <div class="icon-large">
+            <i class="fas fa-code-branch"></i> 
+        </div>
+        
+        <div class="status-message">
+            <h1 data-aos="fade-down" data-aos-delay="200">
+                <span style="color: var(--text-accent);">Code</span> Not Available Yet! 🚧
+            </h1>
+            
+            <p data-aos="fade-up" data-aos-delay="400">
+                Sorry for the inconvenience! We are currently **cleaning up, refactoring, or preparing** the repository for public viewing. 
+                <br><br>
+                This ensures the code you eventually see is optimized and well-documented. We appreciate your patience and will upload the source code soon!
+                <br>
+                Thank you for your interest! 🙏
+            </p>
+        </div>
+
+        <a href="portfolio.html" class="back-button" data-aos="fade-up" data-aos-delay="600">
+            <i class="fas fa-arrow-left me-2"></i> Go Back to Projects
+        </a>
+
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // AOS Initialization (Matching main CV settings)
+        AOS.init({
+            duration: 600,
+            easing: 'ease-out-quad',
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About – SiteWeb Studio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    
+
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background:#0a0a0f;
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+            color: #e2e2e2;
+        }
+        
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Neon Cyan Glow */
+        .glow-cyan {
+            color: #7b61ff;
+            text-shadow: 0 0 2px #00eaff, 0 0 20px #7b61ff;
+        }
+
+        /* Purple Glow */
+        .glow-purple {
+            color: #d26bff;
+            text-shadow: 0 0 4px #d26bff, 0 0 20px #c557ff;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0, 255, 255, 0.2);
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+        }
+
+        .navbar-brand {
+            font-size: 32px;
+            font-weight: 700;
+            color: #7b61ff;
+            text-shadow: 0 0 2px #00eaff;
+        }
+
+        .nav-link {
+            color: #cccccc !important;
+            font-size: 17px;
+        }
+
+        .nav-link:hover {
+            color: #00eaff !important;
+            text-shadow: 0 0 8px #00eaff;
+        }
+
+        /* Logo Animation */
+        .about-logo {
+            width: 230px;
+            border-radius: 15px;
+            filter: drop-shadow(0 0 20px cyan);
+            animation: logoGlow 3s infinite ease-in-out;
+        }
+
+        @keyframes logoGlow {
+            0% { filter: drop-shadow(0 0 10px cyan); }
+            50% { filter: drop-shadow(0 0 30px cyan); }
+            100% { filter: drop-shadow(0 0 10px cyan); }
+        }
+
+        .section-title {
+            font-size: 52px;
+            font-weight: 700;
+            margin-bottom: 35px;
+        }
+
+        /* Cards */
+        .info-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 18px;
+            border: 1px solid rgba(0, 255, 255, 0.25);
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-8px);
+            border-color: #00eaff;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+        }
+
+        /* Stats */
+        .stat-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(255, 0, 255, 0.2);
+            transition: .3s;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-8px);
+            border-color: #d26bff;
+            box-shadow: 0 0 20px rgba(210, 107, 255, 0.5);
+        }
+
+        .stat-num {
+            font-size: 45px;
+            font-weight: 700;
+            color: #d26bff;
+        }
+
+        .team-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(0, 255, 255, 0.2);
+        }
+
+        .team-box img {
+            width: 120px;
+            border-radius: 50%;
+            border: 2px solid cyan;
+        }
+        .video-bg-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1; /* Behind page */
+}
+
+.video-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Makes video fully cover screen */
+    filter: brightness(0.55); /* Darken for readable text */
+}
+
+.about-content {
+    position: relative;
+    z-index: 10;
+    padding: 80px 0;
+}
+ footer{ padding:40px 0; border-top:1px solid rgba(255,255,255,0.03); margin-top:50px; color:rgba(230,240,255,0.7); }
+        
+    </style>
+</head>
+
+<body class="about-bg">
+    
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand glow-cyan" href="index.html"><img src="logo.jpg" alt="logo" style="height:40px">SiteWeb Studio</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active glow-cyan" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<div class="video-bg-container">
+    <video autoplay loop muted playsinline class="video-bg">
+        <source src="about bg.mp4" type="video/mp4">
+    </video>
+</div>
+
+<!-- About Section -->
+<section class="container" style="padding-top: 140px;">
+    <div class="text-center">
+        <img src="logo.jpg" alt="SiteWeb Studio Logo" class="about-logo" data-aos="zoom-in" data-aos-duration="1200">
+
+        <h1 class="section-title glow-cyan mt-4">About SiteWeb Studio</h1>
+
+        <p class="lead" style="max-width: 850px; margin: auto;">
+            SiteWeb Studio is a next-generation <span class="glow-purple">Web Development & Creative Media Agency</span>
+            focused on building modern digital identities.  
+            We create <b class="glow-cyan">Premium Websites, Video Edits, Brand Designs, UI/UX Experiences</b>
+            that help your business grow faster and stand out beautifully in the online world.
+        </p>
+    </div>
+</section>
+
+
+<!-- Story -->
+<section class="container mt-5">
+    <h2 class="section-title glow-purple text-center">Our Story</h2>
+
+    <div class="info-card">
+        <p style="font-size: 17px;">
+            SiteWeb Studio started with a simple idea —  
+            <b class="glow-cyan">to provide world-class digital services to everyone at affordable prices.</b>
+            <br><br>
+            We have worked with creators, startups, small businesses, companies, influencers  
+            and brands who wanted something premium, unique and impactful.
+            <br><br>
+            Today, SiteWeb Studio stands as a trusted partner for  
+            <b class="glow-purple">Web Development, Editing, UI/UX, Branding & Digital Innovation.</b>
+        </p>
+    </div>
+</section>
+
+
+<!-- Vision / Mission / Values -->
+<section class="container mt-5">
+    <h2 class="section-title glow-cyan text-center">What Drives Us</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="info-card">
+                <h4 class="glow-cyan">🎯 Our Vision</h4>
+                <p>To become India’s most modern digital agency delivering futuristic designs & experiences.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="info-card">
+                <h4 class="glow-purple">🚀 Our Mission</h4>
+                <p>To build premium websites & content that boost business growth and brand value.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="info-card">
+                <h4 class="glow-cyan">💡 Our Core Values</h4>
+                <p>Creativity, Quality, Speed, Honesty & Client Satisfaction.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Workflow -->
+<section class="container mt-5">
+    <h2 class="section-title glow-purple text-center">How We Work</h2>
+
+    <div class="info-card">
+        <ul style="font-size: 18px;">
+            <li>Understanding your requirements</li>
+            <li>Creating a modern UI/UX design that fits your brand</li>
+            <li>Building a fast, responsive and beautiful website</li>
+            <li>Editing and optimizing visuals for best quality</li>
+            <li>Testing + SEO + Optimization</li>
+            <li>Fast delivery with support</li>
+        </ul>
+    </div>
+</section>
+
+
+<!-- Stats -->
+<section class="container mt-5">
+    <h2 class="section-title glow-cyan text-center">Our Achievements</h2>
+
+    <div class="row g-4">
+        <div class="col-md-3">
+            <div class="stat-box">
+                <div class="stat-num">+50</div>
+                <p>Websites Delivered</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="stat-box">
+                <div class="stat-num">+150</div>
+                <p>Videos Edited</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="stat-box">
+                <div class="stat-num">+30</div>
+                <p>Clients Served</p>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="stat-box">
+                <div class="stat-num">4.8★</div>
+                <p>Client Rating</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Founder -->
+<section class="container mt-5 pb-5">
+    <h2 class="section-title glow-purple text-center">Meet the Founder</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <div class="team-box">
+                <img src="ME.jpg" alt="Founder">
+                <h4 class="glow-cyan mt-2">Mayank Kumar</h4>
+                <p class="glow-purple">Founder | CEO | Web Developer</p>
+
+                <p>
+                    Specializing in HTML, CSS, JS, Bootstrap  
+                    and high-end advanced professional video editing.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6"><strong>SiteWeb Studio</strong><div class="small-muted">Web Development • Video Editing</div></div>
+        <div class="col-md-6 text-md-end small-muted">© <span id="year"></span> SiteWeb Studio — All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script>
+gsap.from(".section-title", {
+    scrollTrigger: ".section-title",
+    y: 80,
+    opacity: 0,
+    duration: 1.2
+});
+</script>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

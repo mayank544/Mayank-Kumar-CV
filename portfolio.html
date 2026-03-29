@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | My Projects</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        /* CSS Variables - Matching Main CV Theme */
+        :root {
+            --bg-primary: #121212; 
+            --bg-secondary: #1e1e1e; 
+            --text-main: #e0e0e0; 
+            --text-accent: #81b214; /* Neon Green */
+            --text-sub: #bdbdbd;
+            --shadow-color: rgba(0, 0, 0, 0.7);
+            --border-color: #333333;
+        }
+
+        /* Base Body Styling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            padding: 20px;
+        }
+
+        .portfolio-container {
+            max-width: 1400px;
+            margin: 30px auto;
+            background-color: var(--bg-secondary);
+            box-shadow: 0 10px 40px var(--shadow-color);
+            border-radius: 20px;
+            padding: 40px;
+            border: 1px solid var(--border-color);
+        }
+
+        /* Header and Title Styles */
+        .page-header {
+            border-bottom: 3px solid var(--text-accent);
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+        }
+
+        .page-header h1 {
+            color: var(--text-main);
+            font-weight: 900;
+        }
+
+        .page-header p {
+            color: var(--text-accent);
+            font-size: 1.25rem;
+        }
+
+        /* Project Card Styling */
+        .project-card {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%; /* Ensures cards in a row have same height */
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(129, 178, 20, 0.3); /* Accent glow on hover */
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .card-title {
+            color: var(--text-accent);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .card-text {
+            color: var(--text-sub);
+            font-size: 0.95rem;
+        }
+        
+        .project-links a {
+            color: var(--text-accent);
+            text-decoration: none;
+            margin-right: 15px;
+            transition: color 0.3s;
+            font-weight: 600;
+        }
+
+        .project-links a:hover {
+            text-decoration: underline;
+            color: var(--text-main);
+        }
+
+        /* Technology Tags */
+        .tech-tag {
+            display: inline-block;
+            background-color: var(--border-color);
+            color: var(--text-sub);
+            padding: 4px 10px;
+            margin: 3px 3px 5px 0;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        /* Back Button */
+        .back-button {
+            display: inline-block;
+            margin-top: 30px;
+            background-color: var(--text-accent);
+            color: var(--bg-primary);
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(129, 178, 20, 0.5);
+            transition: transform 0.3s, opacity 0.3s;
+        }
+
+        .back-button:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+            color: var(--bg-primary);
+        }
+
+    </style>
+</head>
+<body>
+
+    
+
+    <div class="portfolio-container">
+        
+        <div class="page-header" data-aos="fade-down">
+            <h1>Featured Projects & Portfolio</h1>
+            <p>Showcasing my FrontEnd expertise, Generative AI integration, and design capability.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            
+            <div class="col" data-aos="fade-up" data-aos-delay="100">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Small Startup Website </h5>
+                        <p class="card-text">A high-performance, responsive landing page created for a specific Startup. Focused on secure form submission and email automation integration.</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS3</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://growwithad.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="https://github.com/mayank544/Grow-with-ad/blob/main/index.html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="200">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">E-Commerce Mockup (Startup Project)</h5>
+                        <p class="card-text">Designed for a small local business. Features a multi-page, fast-loading product catalogue with custom CSS animations and a clean, mobile-first design.</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">CSS Grid/Flexbox</span>
+                            <span class="tech-tag">Responsive Design</span>
+                            <span class="tech-tag">Image Optimization</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://luxorostore.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="https://github.com/mayank544/luxorox-store/blob/main/index.html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col" data-aos="fade-up" data-aos-delay="300">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Professional NGO Project</h5>
+                        <p class="card-text">A trusted NGO project. Site made with smooth animation and mobile first design that work perfectly on any device </p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">AOS Animations</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://aparnaservsewasamiti.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="https://github.com/mayank544/AparnaServSewaSamiti/blob/main/index.html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col" data-aos="fade-up" data-aos-delay="400">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Intrective Resume </h5>
+                        <p class="card-text">A Interactive Colorfull & Responsive Resume For My Friend , Demonstrating Core CSS3 Appling Skill.</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3 Appling</span>
+                            <span class="tech-tag">Layout Implemented</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://resumeraunakpandey.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="https://github.com/mayank544/Raunak-pandey-resume-/blob/main/index.html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="500">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Economics Project </h5>
+                        <p class="card-text">A clean, focused Economics Project Site to help student primarily with HTML and CSS, designed for readability and SEO (Search Engine Optimization) fundamentals.</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">HTML Semantic</span>
+                            <span class="tech-tag">CSS Styling</span>
+                            <span class="tech-tag">SEO Structure</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://economicsproject-money-and-banking.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="https://github.com/mayank544/eco-project-/blob/main/index.html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col" data-aos="fade-up" data-aos-delay="600">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">Open Source Cyber Tool</h5>
+                        <p class="card-text">A small Cyber Protector Website to protect public open-source Informations, showcasing Moving Background Logic Implemented.</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Logic Implemented</span>
+                            <span class="tech-tag">Working Protector</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://greensecurehub.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="https://github.com/mayank544/greensecure-hub/blob/main/index.html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col" data-aos="fade-up" data-aos-delay="600">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">All About Ai Web Development</h5>
+                        <p class="card-text">A Site where you find all about ai web development html,css,js,bootstrap, showcasing Generative AI .</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Generative AI</span>
+                            <span class="tech-tag">Informations</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://generativeaimastrycourse.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="code not avilable .html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="600">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">A Medical Site</h5>
+                        <p class="card-text">A small Medical site where you can beign fit according to you daily routien, showcasing Logic Implemented.</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Logic Implemented</span>
+                            <span class="tech-tag">Health</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://fithealthy3.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="code not avilable .html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="600">
+                <div class="project-card">
+                    <div class="card-body">
+                        <h5 class="card-title">SiteWeb Studio (Bussinuss Website)</h5>
+                        <p class="card-text">My Bussinuss Website siteweb studio which was dynamic responsive & intractive, showcasing Everting.</p>
+                        
+                        <div class="my-3">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Bootstrap 5</span>
+                            <span class="tech-tag">JavaScript (ES6+)</span>
+                            <span class="tech-tag">Generative AI</span>
+                            <span class="tech-tag">Bussinuss</span>
+                        </div>
+                        
+                        <div class="project-links mt-3">
+                            <a href="https://siteweb-studio.netlify.app/" target="_blank"><i class="fas fa-eye"></i> Live Demo</a>
+                            <a href="code not avilable .html" target="_blank"><i class="fab fa-github"></i> GitHub Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="500">
+            <h3 style="color: var(--text-main);">
+                <i class="fas fa-laptop-code me-2"></i> Looking for More Projects?
+            </h3>
+            <p style="color: var(--text-sub);">
+                You can find my complete profile on GitHub, which includes even more small projects and contributions.
+            </p>
+            <a href="https://github.com/mayank544" target="_blank" class="btn btn-lg fw-bold mt-3" style="background-color: var(--text-accent); color: var(--bg-secondary); border-radius: 50px; padding: 10px 30px; text-decoration: none;">
+                <i class="fab fa-github me-2"></i> Visit My GitHub Profile For More Website
+            </a>
+        </div>
+        <a href="index.html" class="back-button" data-aos="fade-down">
+        <i class="fas fa-arrow-left me-2"></i> Back to CV
+    </a>
+    </div>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // AOS Initialization
+        AOS.init({
+            duration: 600,
+            easing: 'ease-out-quad',
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+</html>
